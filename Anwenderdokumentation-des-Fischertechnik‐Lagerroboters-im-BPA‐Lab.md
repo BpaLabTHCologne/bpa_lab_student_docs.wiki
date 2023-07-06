@@ -3,7 +3,7 @@ Diese Dokumentation soll dazu dienen, dass Studierende des Studiengangs „Wirts
 
 
 ## Hintergrund des BPA Labs
-Das Business Process Automation Labor (BPA-Lab) soll mehreren Anwendungsgebiete unterstützen und fördern. 
+Das Business Process Automation Labor (BPA-Lab) soll mehrere Anwendungsgebiete unterstützen und fördern. 
 Einerseits soll es der Forschung dienen und zum anderen als Lehr- und Lernumgebung für Studierende und
 Lehrende verwendet werden.
 Im Bereich der Forschung konzentriert sich das BPA-Lab auf die Untersuchung von Methoden, Techniken und Werkzeugen 
