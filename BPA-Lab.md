@@ -1,5 +1,5 @@
-Das Business Process Automation Labor (kurz BPA-Lab) soll mehreren Anwendungsgebieten unterstützen und fördern. 
-Zum einen soll es einerseits der Forschung dienen und zum anderen als Lehr- und Lernumgebung für Studierende und
+Das Business Process Automation Labor (BPA-Lab) soll mehreren Anwendungsgebiete unterstützen und fördern. 
+Einerseits soll es der Forschung dienen und zum anderen als Lehr- und Lernumgebung für Studierende und
 Lehrende verwendet werden.
 Im Bereich der Forschung konzentriert sich das BPA-Lab auf die Untersuchung von Methoden, Techniken und Werkzeugen 
 zur Automatisierung sowie auf die Analyse von Geschäftsprozessen, wobei der Fokus insbesondere auf den Anwendungsfeldern
