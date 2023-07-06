@@ -1,7 +1,7 @@
 ## Einführung 
 Diese Dokumentation soll dazu dienen, dass Studierende des Studiengangs „Wirtschaftsinformatik“, die das Modul „Prozessmanagement“ absolvieren möchten, alle notwendigen Informationen haben, damit sie den Fischertechnik-Lagerroboter des BPA-Labs in ihrem Prozessautomatisierungsprojekt einzusetzen.
 
-### Hintergrund des BPA Labs
+### Motivation und Idee des BPA Labs
 Das Business Process Automation Labor (BPA-Lab) soll mehrere Anwendungsgebiete unterstützen und fördern. 
 Einerseits soll es der Forschung dienen und zum anderen als Lehr- und Lernumgebung für Studierende und
 Lehrende verwendet werden.
