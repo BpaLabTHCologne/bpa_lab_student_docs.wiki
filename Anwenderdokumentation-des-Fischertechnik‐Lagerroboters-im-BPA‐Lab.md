@@ -26,6 +26,12 @@ Neben den bereits genannten physischen Elementen (Greifarm mit Motor und Hochreg
 
 ## Software
 
+### Camunda 8, PMN-Modelle und Camunda Forms
+* **Camunda 8 Cloud** für die Modellierung und Implementierung von Prozessen, die z. B. den Lagerroboter integrieren können.
+* **Warehouse Operation** als Prozess für die Ein- und Auslagerung.
+* **Order processing** als übergeordneter Beispielprozess, der den "Warehouse Operation" Prozess aufruft.
+* **Warehousing data** als Camunda Form im "Order processing" Prozess, um die notwendigen Inputdaten für den "Warehouse Operation" Prozess zu erfassen
+
 ### Datenbanksysteme (lokal gehostet)
 * **MySQL** für die digitale Verwaltung der ein- und ausgelagerten Gegenstände
 * **MongoDB** für die Speicherung der Eventdaten (Ein- und Auslagerung) und Analyse
@@ -36,5 +42,9 @@ Neben den bereits genannten physischen Elementen (Greifarm mit Motor und Hochreg
 * **pymongo** als Python Modul, um über Python mit dem MongoDB Server zu kommunizieren
 * **pyzeebe** als Python Modul für die Erstellung von Job Workers, die mit Zeebe (Camunda 8 Workflow Engine) kommunizieren können
 
-## Camunda 8 und BPMN-Modelle
+### USB-Treiber für den TXT-Controller 
+USB-Treiber, damit die Python Skripte, über z. B. den eigenen Laptop ausgeführt werden können. Das eigene Gerät muss hierfür über ein USB-Kabel mit dem TXT-Controller verbunden sein.
 
+***
+
+# Installationsanleitung
