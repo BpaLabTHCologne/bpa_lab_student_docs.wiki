@@ -27,7 +27,7 @@ Neben den bereits genannten physischen Elementen (Greifarm mit Motor und Hochreg
 ## Software
 
 ### Camunda 8, PMN-Modelle und Camunda Forms
-* **Camunda 8 Cloud** für die Modellierung und Implementierung von Prozessen, die z. B. den Lagerroboter integrieren können.
+* **Camunda 8 Cloud** für die Modellierung und Implementierung von Prozessen, über die z. B. die Integration des Lagerroboters vorgenommen werden kann.
 * **Warehouse Operation** als Prozess für die Ein- und Auslagerung.
 * **Order processing** als übergeordneter Beispielprozess, der den "Warehouse Operation" Prozess aufruft.
 * **Warehousing data** als Camunda Form im "Order processing" Prozess, um die notwendigen Inputdaten für den "Warehouse Operation" Prozess zu erfassen
@@ -47,4 +47,14 @@ USB-Treiber, damit die Python Skripte, über z. B. den eigenen Laptop ausgeführ
 
 ***
 
-# Installationsanleitung
+# Installations- und Konfigurationsanleitung
+
+## Datenbanksysteme
+
+### MySQL Server und Workbench
+1. Lade den [MySQL Community Server Version 8](https://dev.mysql.com/downloads/windows/installer/8.0.html) herunter und führe die Schritte des Installers aus.
+2. Lade die [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) herunter und führe die Schritte des Installers aus.
+3. Nach der Installation des Servers und der Workbench, starte die MySQL Workbench 
+4. Klicke mit der rechten Maustaste auf die Verbindung zum MySQL Server und klicke dann auf **"Start Command Line Client"** 
+5. Führe zunächst folgenden Befehl aus: **source ...\bpa_lab_warehouse_robot\MySQL_Scripts\createUserDB.sql** (Pfad muss entsprechend des Speicherorts angepasst werden)
+6. Zuletzt führe dann noch folgenden Befehl aus: **source ...\bpa_lab_warehouse_robot\MySQL_Scripts\warehouse_place.sql** (Pfad muss entsprechend des Speicherorts angepasst werden
