@@ -33,17 +33,20 @@ Neben den bereits genannten physischen Elementen (Greifarm mit Motor und Hochreg
 * **Warehousing data** als Camunda Form im "Order processing" Prozess, um die notwendigen Inputdaten für den "Warehouse Operation" Prozess zu erfassen
 
 ### Datenbanksysteme (lokal gehostet)
-* **MySQL** für die digitale Verwaltung der ein- und ausgelagerten Gegenstände
-* **MongoDB** für die Speicherung der Eventdaten (Ein- und Auslagerung) und Analyse
+* **MySQL Community Server und Workbench** für die digitale Verwaltung der ein- und ausgelagerten Gegenstände
+* **MongoDB Server und Compass** für die Verwaltung der Eventdaten (Ein- und Auslagerung) 
 
-### Python und Module
+### Python, Connector und Module
 * **Python** als Programmiersprache für den Code zur Kommunikation mit der Camunda 8 Cloud und Steuerung des Lagerroboters
+* **MySQL Connector/Python** als Connector für Python, um mit dem MySQL Server zu kommunizieren
 * **ftrobopy** als Python Modul mit Funktionen zur Motorsteuerung des Lagerroboters
 * **pymongo** als Python Modul, um über Python mit dem MongoDB Server zu kommunizieren
 * **pyzeebe** als Python Modul für die Erstellung von Job Workers, die mit Zeebe (Camunda 8 Workflow Engine) kommunizieren können
 
-### USB-Treiber für den TXT-Controller 
-USB-Treiber, damit die Python Skripte, über z. B. den eigenen Laptop ausgeführt werden können. Das eigene Gerät muss hierfür über ein USB-Kabel mit dem TXT-Controller verbunden sein.
+### USB-Treiber für den TXT-Controller
+* **WICHTIG: Der Treiber ist nur für Windows und leider gibt es keinen Treiber für MacOS. Linux benötigt keinen Treiber**
+* USB-Treiber, damit die Python Skripte, über z. B. den eigenen Laptop ausgeführt werden können. Das eigene Gerät muss hierfür über ein USB-Kabel mit dem TXT-Controller verbunden sein. 
+
 
 ***
 
@@ -56,5 +59,35 @@ USB-Treiber, damit die Python Skripte, über z. B. den eigenen Laptop ausgeführ
 2. Lade die [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) herunter und führe die Schritte des Installers aus.
 3. Nach der Installation des Servers und der Workbench, starte die MySQL Workbench 
 4. Klicke mit der rechten Maustaste auf die Verbindung zum MySQL Server und klicke dann auf **"Start Command Line Client"** 
-5. Führe zunächst folgenden Befehl aus: **source ...\bpa_lab_warehouse_robot\MySQL_Scripts\createUserDB.sql** (Pfad muss entsprechend des Speicherorts angepasst werden)
-6. Zuletzt führe dann noch folgenden Befehl aus: **source ...\bpa_lab_warehouse_robot\MySQL_Scripts\warehouse_place.sql** (Pfad muss entsprechend des Speicherorts angepasst werden
+5. Führe zunächst folgenden Befehl aus: `source ...\bpa_lab_warehouse_robot\MySQL_Scripts\createUserDB.sql` (Pfad muss entsprechend des Speicherorts angepasst werden)
+6. Zuletzt führe dann noch folgenden Befehl aus: `source ...\bpa_lab_warehouse_robot\MySQL_Scripts\warehouse_place.sql`(Pfad muss entsprechend des Speicherorts angepasst werden
+
+### MongoDB Server und Compass
+1. Lade den [MongoDB Community Server](https://www.mongodb.com/try/download/community) herunter und führe die Schritte des Installers aus.
+2. Lade den [MongoDB Compass (GUI)](https://www.mongodb.com/try/download/compass) herunter und führe die Schritte des Installers aus.
+3. Nach der Installation starte den MongoDB Compass und verbinde dich mit dem lokal gehosteten MongoDB Server
+4. Füge eine neue Datenbank hinzu mit dem Namen **"camundaEvents"** und der Name der Collection muss **"robotEvents"** sein
+
+## Python, Connector und Module
+
+### Python 
+1. Lade zunächst den Installer von [Python 3.11.x](https://www.python.org/downloads/release/python-3114/) für dein Betriebssystem herunter.
+2. Wenn du die Schritte des Installers durchläufst, achte darauf, dass Python zur PATH Umgebungsvariable hinzugefügt wird.
+3. Ist die Installation fertig, prüfe über die Konsole mit dem Befehl `python --version`, ob Python installiert ist. 
+4. Prüfe außerdem über den Befehl `pip --version`, ob Pip installierst. Dies wird im folgenden für die Installation der Module benötigt.
+
+### MySQL Connector/Python
+Installiere über [Connector/Python Version 8](https://dev.mysql.com/downloads/connector/python/) den Connector, nachdem du dein Betriebssystem ausgewählt hast.
+
+### Python Module 
+1. Öffne die Konsole/Terminal 
+2. Installiere das Modul ftrobopy mit dem Befehl `pip install ftrobopy`
+3. Danach installiere das Modul pymongo mit dem Befehl `pip install pymongo`
+4. Zuletzt installiere das Modul pyzeebe mit dem Befehl `pip install pyzeebe`
+
+## USB-Treiber für den TXT-Controller
+1. Lade unter [USB-Treiber Dowload](https://www.fischertechnik-schweiz.ch/de/downloads) den USB-Driver herunter. 
+2. Den Download findest du unter **Wichtige ROBOTICS Downloads > TXT Controller > USB Driver Win 64/32**
+
+***
+# Anleitung für eine erfolgreiche Prozessausführung
