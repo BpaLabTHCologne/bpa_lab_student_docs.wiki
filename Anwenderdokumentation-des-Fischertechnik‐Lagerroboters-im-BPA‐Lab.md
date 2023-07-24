@@ -19,7 +19,7 @@ Der Lagerroboter ist ein Produkt von [Fischertechnik](https://www.fischertechnik
 ***
 
 # Übersicht über die Komponenten
-Nachfolgend werden alle Komponenten, die für den Einsatz des Lagerroboters benötigt werden, aufgeführt. Dabei wird zwischen Hardware, Software und BPMN-Prozessmodellen zur Ausführung des Prozesses in der Camunda Cloud unterschieden.
+Nachfolgend werden alle Komponenten, die für den Einsatz des Lagerroboters benötigt werden, aufgeführt. Dabei wird zwischen Hardware, Software und BPMN-Prozessmodellen zur Ausführung des Prozesses in der Camunda 8 Cloud unterschieden.
 
 ## Hardware
 Neben den bereits genannten physischen Elementen (Greifarm mit Motor und Hochregal), die die konkreten Funktionen des Lagerroboters ausführen, gibt es zusätzlich noch einen **TXT Controller** von Fischertechnik, über den die Programme ausgeführt werden, die den Roboter steuern können. 
@@ -78,7 +78,8 @@ Das komplette Projekt mit dem Python Code, SQL Befehlen und BPMN-Modellen ist in
 4. Prüfe außerdem über den Befehl `pip --version`, ob Pip installierst. Dies wird im folgenden für die Installation der Module benötigt.
 
 ### MySQL Connector/Python
-Installiere über [Connector/Python Version 8](https://dev.mysql.com/downloads/connector/python/) den Connector, nachdem du dein Betriebssystem ausgewählt hast.
+**Windows:** Installiere über [Connector/Python Version 8 Windows](https://downloads.mysql.com/archives/c-python/) den Connector.
+**Linux:** Installiere über [Connector/Python Version 8](https://dev.mysql.com/downloads/connector/python/) den Connector, nachdem du dein Linux-System ausgewählt hast.
 
 ### Python Module 
 1. Öffne die Konsole/Terminal 
