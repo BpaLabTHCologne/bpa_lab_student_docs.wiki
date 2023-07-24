@@ -79,7 +79,7 @@ Das komplette Projekt mit dem Python Code, SQL Befehlen und BPMN-Modellen ist in
 
 ### MySQL Connector/Python
 * **Windows:** Installiere über [Connector/Python Version 8 Windows](https://downloads.mysql.com/archives/c-python/) den Connector.
-* **Linux:** Installiere über [Connector/Python Version 8](https://dev.mysql.com/downloads/connector/python/) den Connector, nachdem du dein Linux-System ausgewählt hast.
+* **Linux:** Installiere über [Connector/Python Version 8 Linux](https://dev.mysql.com/downloads/connector/python/) den Connector, nachdem du dein Linux-System ausgewählt hast.
 
 ### Python Module 
 1. Öffne die Konsole/Terminal 
