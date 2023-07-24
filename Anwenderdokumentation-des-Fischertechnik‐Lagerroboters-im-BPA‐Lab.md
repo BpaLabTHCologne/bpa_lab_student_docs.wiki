@@ -22,7 +22,7 @@ Der Lagerroboter ist ein Produkt von [Fischertechnik](https://www.fischertechnik
 Nachfolgend werden alle Komponenten, die für den Einsatz des Lagerroboters benötigt werden, aufgeführt. Dabei wird zwischen Hardware, Software und BPMN-Prozessmodellen zur Ausführung des Prozesses in der Camunda Cloud unterschieden.
 
 ## Hardware
-Neben den bereits genannten physischen Elementen (Greifarm mit Motor und Hochregal), die die konkreten Funktionen des Lagerroboters ausführen, gibt es zusätzlich noch einen **TXT Controller** von Fischertechnik, über den die Programme ausgeführt werden, die z. B. die Motorbewegungen bestimmen. 
+Neben den bereits genannten physischen Elementen (Greifarm mit Motor und Hochregal), die die konkreten Funktionen des Lagerroboters ausführen, gibt es zusätzlich noch einen **TXT Controller** von Fischertechnik, über den die Programme ausgeführt werden, die den Roboter steuern können. 
 
 ## Software
 Das komplette Projekt mit dem Python Code, SQL Befehlen und BPMN-Modellen ist in dem ["bpa_lab_warehouse_robot"](https://github.com/BpaLabTHCologne/bpa_lab_warehouse_robot) Repository abgelegt
