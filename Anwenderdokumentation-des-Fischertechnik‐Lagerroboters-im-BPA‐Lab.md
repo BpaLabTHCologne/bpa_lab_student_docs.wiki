@@ -60,8 +60,8 @@ Das komplette Projekt mit dem Python Code, SQL Befehlen und BPMN-Modellen ist in
 2. Lade die [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) herunter und führe die Schritte des Installers aus.
 3. Nach der Installation des Servers und der Workbench, starte die MySQL Workbench 
 4. Klicke mit der rechten Maustaste auf die Verbindung zum MySQL Server und klicke dann auf **"Start Command Line Client"** 
-5. Führe zunächst folgenden Befehl aus: `source ...\bpa_lab_warehouse_robot\MySQL_Scripts\createUserDB.sql` (Pfad muss entsprechend des Speicherorts angepasst werden)
-6. Zuletzt führe dann noch folgenden Befehl aus: `source ...\bpa_lab_warehouse_robot\MySQL_Scripts\warehouse_place.sql`(Pfad muss entsprechend des Speicherorts angepasst werden
+5. Führe zunächst folgenden Befehl aus: `source ...\bpa_lab_warehouse_robot\MySQL_Scripts\createUserDB.sql` (Pfad muss entsprechend angepasst werden)
+6. Zuletzt führe dann noch folgenden Befehl aus: `source ...\bpa_lab_warehouse_robot\MySQL_Scripts\warehouse_place.sql`(Pfad muss entsprechend angepasst werden
 
 ### MongoDB Server und Compass
 1. Lade den [MongoDB Community Server](https://www.mongodb.com/try/download/community) herunter und führe die Schritte des Installers aus.
