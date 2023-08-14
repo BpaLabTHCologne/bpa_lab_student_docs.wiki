@@ -93,14 +93,3 @@ Das komplette Projekt mit dem Python Code, SQL Befehlen und BPMN-Modellen ist in
 ## USB-Treiber für den TXT-Controller
 1. Lade unter [USB-Treiber Dowload](https://www.fischertechnik-schweiz.ch/de/downloads) den USB-Driver herunter. 
 2. Den Download findest du unter **Wichtige ROBOTICS Downloads > TXT Controller > USB Driver Win 64/32**
-
-***
-# Anleitung für eine erfolgreiche Prozessausführung
-
-1. Verbinde deinen Laptop über ein USB-Kabel mit dem TXT-Controller des Lagerroboters und schalte diesen an
-2. Prüfe, ob der MySQL und MongoDB Server am laufen sind 
-3. Starte den "Order processing" Prozess in der Camunda Cloud
-4. Zeige dir die gestartete Prozessinstanz in "Operate" an und klicke auf die User Task "Input order details", um in die "Tasklist" zu gelangen
-5. Trage die Daten in das Formular ein und bestimme, ob ein- oder ausgelagert werden soll
-6. Starte die beiden Python Skripte "ProcessOrder.py"  und "WarehouseOperation.py" in zwei verschiedenen Terminals
-7. Der Prozess sollte jetzt durchlaufen werden und der Lagerroboter sollte die entsprechende Aktion (Ein - oder Auslagerung) durchführen
