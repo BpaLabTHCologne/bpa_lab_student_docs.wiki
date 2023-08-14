@@ -16,6 +16,9 @@ um ein ganzheitliches Verständnis der zugrunde liegenden Prozesse zu erlangen.
 ## Grundlegende Funktionalität des Lagerroboters
 Der Lagerroboter ist ein Produkt von [Fischertechnik](https://www.fischertechnik.de/de-de), das aus einem Baukasten konstruiert wurde. Der Roboter hat einen Greifarm, der sich mithilfe eines Motors horizontal und vertikal bewegen kann. Neben dem Greifarm gibt es ein Hochregal mit sechs Lagerplätzen, die der Greifarm ansteuern und einen Gegenstand in diese einlagern oder auslagern kann. In diesem Modell werden abgerundete Bausteine von Fischertechnik als Gegenstände genutzt.
 
+![image](https://github.com/BpaLabTHCologne/bpa_lab_student_docs/assets/134142150/7e61d157-bf0b-4016-b8e8-1d36cd364fae)
+
+
 ***
 
 # Übersicht über die Komponenten
