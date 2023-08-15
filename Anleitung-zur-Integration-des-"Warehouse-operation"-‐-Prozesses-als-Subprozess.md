@@ -18,7 +18,7 @@ Der Prozess besteht insgesamt nur aus zwei Aktivitäten. In **"Input order detai
 ### "Warehouse operation"
 ![image](https://github.com/BpaLabTHCologne/bpa_lab_student_docs/assets/134142150/62ef6ade-9738-48c6-a8e3-8bf802b3d628)
 
-In den Eigenschaften der "Call Activity" kann der aufzurufende Prozess mit der Aktivität verbunden werden. Dafür muss der Prozess, der aufgerufen werden soll, aber im gleichen Projektordner wie der aufrufende Prozess sein. Um den Aufruf in der Aktivität zu implementieren, muss in der Eigenschaft "Called element" die Prozess ID des aufzurufenden Prozesses angegeben werden. Weitere Infos finden man in der [Dokumentation von Camunda 8 zu "Call Activities"](https://docs.camunda.io/docs/components/modeler/bpmn/call-activities/) 
+In den Eigenschaften der "Call Activity" kann der aufzurufende Prozess mit der Aktivität verbunden werden. Dafür muss der Prozess, der aufgerufen werden soll, aber im gleichen Projektordner wie der aufrufende Prozess sein. Um den Aufruf in der Aktivität zu implementieren, muss in der Eigenschaft "Called element" die Prozess ID des aufzurufenden Prozesses angegeben werden. Weitere Infos finden man in der [Dokumentation von Camunda 8 zu "Call Activities"](https://docs.camunda.io/docs/components/modeler/bpmn/call-activities/).
 In diesem Fall wird außerdem ein Input für den "Warehouse operation" aus dem aufrufenden übergeordneten Prozess benötigt. Der Input ist der Tasktyp, der in der User Task "Input order details" erfasst wird. Diese Prozessvariable muss hier an den aufgerufenen Prozess übergeben werden, weil sie im "Warehouse operation"-Prozess für die Prozesslogik benötigt wird.
 
 
