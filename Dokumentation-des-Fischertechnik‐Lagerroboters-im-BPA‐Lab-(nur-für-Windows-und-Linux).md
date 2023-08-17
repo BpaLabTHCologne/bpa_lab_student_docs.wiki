@@ -48,13 +48,13 @@ Das komplette Projekt mit dem Python Code, SQL Befehlen und BPMN-Modellen ist in
 * **pyzeebe** als Python Modul für die Erstellung von Job Workers, die mit Zeebe (Camunda 8 Workflow Engine) kommunizieren können
 
 ### USB-Treiber für den TXT-Controller
-* **WICHTIG: Der Treiber ist nur für Windows und leider gibt es keinen Treiber für MacOS. Linux benötigt keinen Treiber**
+* **WICHTIG: Der Treiber ist nur für Windows und leider gibt es keinen Treiber für MacOS. Linux benötigt keinen extra Treiber**
 * USB-Treiber, damit die Python Skripte, über z. B. den eigenen Laptop ausgeführt werden können. Das eigene Gerät muss hierfür über ein USB-Kabel mit dem TXT-Controller verbunden sein. 
 
 
 ***
 
-# Installations- und Konfigurationsanleitung
+# Installations- und Konfigurationsanleitung 
 
 ## Datenbanksysteme
 
