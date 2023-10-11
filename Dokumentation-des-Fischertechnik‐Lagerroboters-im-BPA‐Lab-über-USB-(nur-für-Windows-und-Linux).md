@@ -30,7 +30,7 @@ Neben den bereits genannten physischen Elementen (Greifarm mit Motor und Hochreg
 ## Software
 Das komplette Projekt mit dem Python Code, SQL Befehlen und BPMN-Modellen ist in dem ["bpa_lab_warehouse_robot"](https://github.com/BpaLabTHCologne/bpa_lab_warehouse_robot) Repository abgelegt
 
-### Camunda 8, PMN-Modelle und Camunda Forms
+### Camunda 8, BPMN-Modelle und Camunda Forms
 * **Camunda 8 Cloud** für die Modellierung und Implementierung von Prozessen, über die z. B. die Integration des Lagerroboters vorgenommen werden kann.
 * **Warehouse Operation** als Prozess für die Ein- und Auslagerung.
 * **Order processing** als übergeordneter Beispielprozess, der den "Warehouse Operation" Prozess aufruft.
